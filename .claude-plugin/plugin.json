@@ -1,0 +1,20 @@
+{
+  "name": "va-claims-research",
+  "version": "0.1.0",
+  "description": "Helps veterans research potential VA disability claims in plain language: claim research briefs, presumptive and PACT Act checks, secondary condition research, and medical literature packets for a veteran's doctor. Research and education only; points every veteran to a free VA-accredited representative.",
+  "author": {
+    "name": "Bryan A. Snyder"
+  },
+  "license": "MIT",
+  "keywords": [
+    "veterans",
+    "VA disability",
+    "VA claims",
+    "PACT Act",
+    "presumptive conditions",
+    "secondary service connection",
+    "PubMed",
+    "medical literature",
+    "38 CFR"
+  ]
+}
