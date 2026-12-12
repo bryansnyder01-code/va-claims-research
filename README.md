@@ -2,7 +2,7 @@
 
 A Claude plugin that helps veterans research possible VA disability claims in plain language, using official VA and federal sources and peer-reviewed medical literature. It explains and organizes; it does not decide claims, file anything, or replace an accredited representative.
 
-Built by Bryan A. Snyder.
+Built by Bryan A. Snyder. This is an independent project. It is not affiliated with, endorsed by, or an official product of the U.S. Department of Veterans Affairs.
 
 ## What it does
 
